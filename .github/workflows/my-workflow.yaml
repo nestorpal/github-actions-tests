@@ -1,0 +1,15 @@
+name: My Second Workflow
+on: push
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Step 1
+        run: echo "Hello from Step 1 - Second Workflow"
+      - name: Step 2
+        run: echo "Hello from Step 2 - Second Workflow"
+  second-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Step 2
+        run: echo "Hello from Final Step - Job 2 - Second Workflow"
